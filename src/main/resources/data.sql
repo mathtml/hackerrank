@@ -32,8 +32,8 @@ INSERT INTO tbl_products (
              'ACTIVE',
              '11111111-1111-1111-1111-111111111111',
              '22222222-2222-2222-2222-222222222222',
-             CURRENT_TIMESTAMP,
-             CURRENT_TIMESTAMP
+             '2026-03-15T12:31:11.703023',
+             '2026-03-15T12:31:11.703023'
          );
 
 INSERT INTO tbl_product_images (id, image_url, product_id)
