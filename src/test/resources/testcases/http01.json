@@ -1,11 +1,196 @@
-{"request": {"method": "GET", "url": "/products", "headers": {}, "body": {}}, "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": [{"id": "33333333-3333-3333-3333-333333333333", "name": "iPhone 15"}]}}
+{"request": {"method": "GET", "url": "/products", "headers": {}, "body": {}}, "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": [
+  {
+    "id": "33333333-3333-3333-3333-333333333333",
+    "name": "iPhone 15"
+  },
+  {
+    "id": "f2f2f2f2-f2f2-f2f2-f2f2-f2f2f2f2f2f2",
+    "name": "Nintendo Switch OLED"
+  },
+  {
+    "id": "10000000-0000-0000-0000-000000000001",
+    "name": "PlayStation 5"
+  },
+  {
+    "id": "10000000-0000-0000-0000-000000000002",
+    "name": "MacBook Air M2"
+  },
+  {
+    "id": "10000000-0000-0000-0000-000000000003",
+    "name": "Apple Watch S9"
+  },
+  {
+    "id": "10000000-0000-0000-0000-000000000004",
+    "name": "iPad Air 5"
+  },
+  {
+    "id": "10000000-0000-0000-0000-000000000005",
+    "name": "AirPods Pro 2"
+  }
+]}}
 
-{"request": {"method": "GET", "url": "/products/33333333-3333-3333-3333-333333333333", "headers": {}, "body": {}}, "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": {"id": "33333333-3333-3333-3333-333333333333", "name": "iPhone 15", "subtitle": "128GB Black", "description": "Apple smartphone", "price": 5200.00, "currency": "BRL", "conditionType": "NEW", "availableQuantity": 10, "soldQuantity": 2, "status": "ACTIVE"}}}
+{"request": {"method": "GET", "url": "/products/33333333-3333-3333-3333-333333333333", "headers": {}, "body": {}}, "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": {
+  "id": "33333333-3333-3333-3333-333333333333",
+  "name": "iPhone 15",
+  "subtitle": "128GB Black",
+  "description": "Apple smartphone",
+  "price": 5200.00,
+  "currency": "BRL",
+  "conditionType": "NEW",
+  "availableQuantity": 10,
+  "soldQuantity": 2,
+  "status": "ACTIVE",
+  "createdAt": "2026-03-15T12:31:11.703023",
+  "updatedAt": "2026-03-15T12:31:11.703023",
+  "images": [
+    {
+      "id": "44444444-4444-4444-4444-444444444444",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_680991-MLA95497804976_102025-O.webp"
+    },
+    {
+      "id": "55555555-5555-5555-5555-555555555555",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_2X_703406-MLA95937436407_102025-F.webp"
+    }
+  ],
+  "features": [
+    {
+      "id": "66666666-6666-6666-6666-666666666666",
+      "name": "Tamanho da tela",
+      "vl_value": "6.1"
+    },
+    {
+      "id": "77777777-7777-7777-7777-777777777777",
+      "name": "Memória interna",
+      "vl_value": "128 GB"
+    },
+    {
+      "id": "88888888-8888-8888-8888-888888888888",
+      "name": "Memória RAM",
+      "vl_value": "6 GB"
+    },
+    {
+      "id": "99999999-9999-9999-9999-999999999999",
+      "name": "Câmera traseira",
+      "vl_value": "48 MP"
+    },
+    {
+      "id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "name": "Câmera frontal",
+      "vl_value": "12 MP"
+    },
+    {
+      "id": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+      "name": "NFC",
+      "vl_value": "Sim"
+    },
+    {
+      "id": "cccccccc-cccc-cccc-cccc-cccccccccccc",
+      "name": "Sistema operacional",
+      "vl_value": "iOS 17"
+    },
+    {
+      "id": "dddddddd-dddd-dddd-dddd-dddddddddddd",
+      "name": "Rede",
+      "vl_value": "5G"
+    },
+    {
+      "id": "eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee",
+      "name": "Conector",
+      "vl_value": "USB-C"
+    },
+    {
+      "id": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "name": "Reconhecimento",
+      "vl_value": "Face ID"
+    }
+  ],
+  "payments": {
+    "pixPrice": 4680.000,
+    "installments": [
+      {
+        "max": 1,
+        "value": 5200.00,
+        "totalWithInterest": 5200.00
+      },
+      {
+        "max": 2,
+        "value": 2600.00,
+        "totalWithInterest": 5200.00
+      },
+      {
+        "max": 3,
+        "value": 1733.33,
+        "totalWithInterest": 5200.00
+      },
+      {
+        "max": 4,
+        "value": 1404.00,
+        "totalWithInterest": 5616.0000
+      },
+      {
+        "max": 5,
+        "value": 1144.00,
+        "totalWithInterest": 5720.0000
+      },
+      {
+        "max": 6,
+        "value": 970.67,
+        "totalWithInterest": 5824.0000
+      },
+      {
+        "max": 7,
+        "value": 846.86,
+        "totalWithInterest": 5928.0000
+      },
+      {
+        "max": 8,
+        "value": 754.00,
+        "totalWithInterest": 6032.0000
+      },
+      {
+        "max": 9,
+        "value": 681.78,
+        "totalWithInterest": 6136.0000
+      },
+      {
+        "max": 10,
+        "value": 624.00,
+        "totalWithInterest": 6240.0000
+      },
+      {
+        "max": 11,
+        "value": 576.73,
+        "totalWithInterest": 6344.0000
+      },
+      {
+        "max": 12,
+        "value": 537.33,
+        "totalWithInterest": 6448.0000
+      }
+    ],
+    "bestInstallment": {
+      "quantity": 3,
+      "value": 1733.33
+    }
+  }
+}}}
 
-{"request": {"method": "GET", "url": "/products/00000000-0000-0000-0000-000000000000", "headers": {}, "body": {}}, "response": {"status_code": 404, "headers": {}, "body": {}}}
+{"request": {"method": "GET", "url": "/products/00000000-0000-0000-0000-000000000000", "headers": {}, "body": {}}, "response": {"status_code": 404, "headers": {"Content-Type": "application/json"}, "body": {"error": "product_not_found", "message": "Produto não encontrado", "status": 404}}}
 
-{"request": {"method": "GET", "url": "/product", "headers": {}, "body": {}}, "response": {"status_code": 404, "headers": {}, "body": {}}}
+{"request": {"method": "GET", "url": "/product", "headers": {}, "body": {}}, "response": {"status_code": 404, "headers": {"Content-Type": "application/json"}, "body": {"error": "route_not_found", "message": "A rota /product não existe", "status": 404, "available_routes": ["GET /products", "GET /products/{id}"]}}}
 
-{"request": {"method": "GET", "url": "/products/abc", "headers": {}, "body": {}}, "response": {"status_code": 400, "headers": {}, "body": {}}}
+{"request": {"method": "GET", "url": "/products/abc", "headers": {}, "body": {}}, "response": {"status_code": 400, "headers": {}, "body": {
+  "status": 400,
+  "message": "O valor 'abc' não é um UUID válido.",
+  "error": "invalid_id_format"
+}}}
 
-{"request": {"method": "GET", "url": "/products", "headers": {}, "body": {}}, "response": {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": [{"id": "33333333-3333-3333-3333-333333333333", "name": "iPhone 15"}]}}
+{"request": {"method": "GET", "url": "/invalid-route", "headers": {}, "body": {}}, "response": {"status_code": 404, "headers": {}, "body": {
+  "message": "A rota /invalid-route não existe",
+  "error": "route_not_found",
+  "available_routes": [
+    "GET /products/{id}",
+    "GET /products"
+  ],
+  "status": 404
+}}}

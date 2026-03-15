@@ -3,16 +3,12 @@ package com.hackerrank.sample.exception;
 import com.hackerrank.sample.dto.ApiErrorResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
-
-import org.springframework.http.HttpStatus;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.servlet.NoHandlerFoundException;
 import org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping;
 
 import java.util.List;
 import java.util.Map;
-import java.util.stream.Collectors;
-
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
@@ -35,6 +31,18 @@ public class GlobalExceptionHandler {
         );
     }
 
+    // erro quando UUID é inválido (ex: /products/abc)
+    @ExceptionHandler(MethodArgumentTypeMismatchException.class)
+    @ResponseStatus(HttpStatus.BAD_REQUEST)
+    public Map<String, Object> handleInvalidUUID(MethodArgumentTypeMismatchException ex) {
+
+        return Map.of(
+                "error", "invalid_id_format",
+                "message", "O valor '" + ex.getValue() + "' não é um UUID válido.",
+                "status", 400
+        );
+    }
+
     // erro quando rota não existe
     @ExceptionHandler(NoHandlerFoundException.class)
     @ResponseStatus(HttpStatus.NOT_FOUND)
@@ -45,16 +53,14 @@ public class GlobalExceptionHandler {
                 .stream()
                 .flatMap(entry ->
                         entry.getKey().getMethodsCondition().getMethods().stream()
-                                .map(method ->
-                                        {
-                                            assert entry.getKey().getPathPatternsCondition() != null;
-                                            return method + " " +
-                                                    entry.getKey().getPathPatternsCondition()
-                                                            .getPatternValues()
-                                                            .iterator()
-                                                            .next();
-                                        }
-                                )
+                                .map(method -> {
+                                    assert entry.getKey().getPathPatternsCondition() != null;
+                                    return method + " " +
+                                            entry.getKey().getPathPatternsCondition()
+                                                    .getPatternValues()
+                                                    .iterator()
+                                                    .next();
+                                })
                 )
                 .toList();
 

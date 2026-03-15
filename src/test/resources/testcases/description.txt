@@ -1,2 +1,2 @@
-http00.json: List all products
-http01.json: Get product details by id
+http00.json: List all products and get product details by id
+http01.json: List all products and get product details by id
