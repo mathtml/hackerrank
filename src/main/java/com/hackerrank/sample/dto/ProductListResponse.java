@@ -1,0 +1,15 @@
+package com.hackerrank.sample.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+
+import java.util.UUID;
+
+@Getter
+@AllArgsConstructor
+public class ProductListResponse {
+
+    private UUID id;
+    private String name;
+
+}
