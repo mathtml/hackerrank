@@ -1,15 +1,15 @@
 package com.hackerrank.sample.service;
 
 import com.hackerrank.sample.model.Model;
-import jakarta.validation.Valid;
-
 import java.util.List;
 
 public interface ModelService {
+    void deleteAllModels();
+    void deleteModelById(Long id);
 
-    void create(Model model);
+    void createModel(Model model);
 
-    List<Model> getAll();
+    Model getModelById(Long id);
 
-    void erase();
+    List<Model> getAllModels();
 }
