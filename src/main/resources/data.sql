@@ -104,3 +104,24 @@ INSERT INTO tbl_categories (id, name) VALUES
                                           ('b2b2b2b2-b2b2-b2b2-b2b2-b2b2b2b2b2b2', 'Informatica'),
                                           ('c3c3c3c3-c3c3-c3c3-c3c3-c3c3c3c3c3c3', 'Wearables'),
                                           ('d4d4d4d4-d4d4-d4d4-d4d4-d4d4d4d4d4d4', 'Audio');
+
+INSERT INTO tbl_products (id, name, subtitle, description, price, currency, condition_type, available_quantity, sold_quantity, status, category_id, seller_id, created_at, updated_at) VALUES
+                                                                                                                                                                                           ('10000000-0000-0000-0000-000000000001', 'PlayStation 5', '825GB Digital', 'Console Sony ultima geracao', 3999.00, 'BRL', 'NEW', 15, 5, 'ACTIVE', 'a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1', '22222222-2222-2222-2222-222222222222', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+                                                                                                                                                                                           ('10000000-0000-0000-0000-000000000002', 'MacBook Air M2', '8GB 256GB SSD', 'Notebook Apple ultra fino', 7200.00, 'BRL', 'NEW', 8, 2, 'ACTIVE', 'b2b2b2b2-b2b2-b2b2-b2b2-b2b2b2b2b2b2', '22222222-2222-2222-2222-222222222222', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+                                                                                                                                                                                           ('10000000-0000-0000-0000-000000000003', 'Apple Watch S9', '45mm Midnight', 'Relogio inteligente GPS', 3100.00, 'BRL', 'NEW', 12, 4, 'ACTIVE', 'c3c3c3c3-c3c3-c3c3-c3c3-c3c3c3c3c3c3', '22222222-2222-2222-2222-222222222222', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+                                                                                                                                                                                           ('10000000-0000-0000-0000-000000000004', 'iPad Air 5', '64GB Wi-Fi Blue', 'Tablet com chip M1', 4500.00, 'BRL', 'NEW', 10, 3, 'ACTIVE', '11111111-1111-1111-1111-111111111111', '22222222-2222-2222-2222-222222222222', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+                                                                                                                                                                                           ('10000000-0000-0000-0000-000000000005', 'AirPods Pro 2', 'MagSafe USB-C', 'Fones de ouvido com cancelamento de ruido', 1800.00, 'BRL', 'NEW', 25, 10, 'ACTIVE', 'd4d4d4d4-d4d4-d4d4-d4d4-d4d4d4d4d4d4', '22222222-2222-2222-2222-222222222222', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);
+
+INSERT INTO tbl_product_images (id, image_url, product_id) VALUES
+                                                               ('f0f0f0f0-0000-0000-0000-000000000001', 'https://http2.mlstatic.com/D_NQ_NP_2X_727482-MLA99962144409_112025-F.webp', '10000000-0000-0000-0000-000000000001'),
+                                                               ('f0f0f0f0-0000-0000-0000-000000000002', 'https://http2.mlstatic.com/D_NQ_NP_2X_714016-MLA106847830028_022026-F.webp', '10000000-0000-0000-0000-000000000002'),
+                                                               ('f0f0f0f0-0000-0000-0000-000000000003', 'https://http2.mlstatic.com/D_NQ_NP_2X_972666-MLA99373702760_112025-F.webp', '10000000-0000-0000-0000-000000000003'),
+                                                               ('f0f0f0f0-0000-0000-0000-000000000004', 'https://http2.mlstatic.com/D_NQ_NP_2X_911033-MLA96129805001_102025-F.webp', '10000000-0000-0000-0000-000000000004'),
+                                                               ('f0f0f0f0-0000-0000-0000-000000000005', 'https://http2.mlstatic.com/D_NQ_NP_2X_983699-MLA96154876825_102025-F.webp', '10000000-0000-0000-0000-000000000005');
+
+INSERT INTO tbl_product_features (id, name, vl_value, product_id) VALUES
+                                                                      ('e0e0e0e0-0000-0000-0000-000000000001', 'Processador', 'Custom Zen 2', '10000000-0000-0000-0000-000000000001'),
+                                                                      ('e0e0e0e0-0000-0000-0000-000000000002', 'Memoria RAM', '8 GB', '10000000-0000-0000-0000-000000000002'),
+                                                                      ('e0e0e0e0-0000-0000-0000-000000000003', 'Resistencia a agua', '50 metros', '10000000-0000-0000-0000-000000000003'),
+                                                                      ('e0e0e0e0-0000-0000-0000-000000000004', 'Tela', 'Liquid Retina 10.9"', '10000000-0000-0000-0000-000000000004'),
+                                                                      ('e0e0e0e0-0000-0000-0000-000000000005', 'Conexao', 'Bluetooth 5.3', '10000000-0000-0000-0000-000000000005');
